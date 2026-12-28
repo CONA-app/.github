@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 212" width="800" height="212">
+  <title>CONA · Berlin at sunrise</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#c7ddff"/>
+      <stop offset=".62" stop-color="#ffedef"/>
+      <stop offset="1" stop-color="#ffbc8f"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="800" height="212" rx="12"/></clipPath>
+    <g id="car">
+      <rect width="69" height="15" rx="3" fill="#ffbf31"/>
+      <path d="M1 4h67v6H1z" fill="#21294c"/>
+      <path d="M4 5h4v4H4zM12 5h6v4h-6zM22 5h7v4h-7zM32 5h6v4h-6zM41 5h7v4h-7zM52 5h6v4h-6zM62 5h4v4h-4z" fill="#99bbde"/>
+      <path d="M10 3v11m10 0V3m30 0v11m10 0V3" stroke="#dc8821"/>
+    </g>
+    <path id="arch" d="M0 0h80v28h-9v-6C71 0 9 0 9 22v6H0z"/>
+    <path id="windows" d="M0 0h4v4H0zM9 0h4v4H9zM18 0h4v4h-4z"/>
+    <path id="star" d="M0-5 1-1 5 0 1 1 0 5-1 1-5 0-1-1Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="800" height="212" fill="url(#sky)"/>
+    <circle cx="701" cy="93" r="37" fill="#ffae62"/>
+    <path fill="#fff" opacity=".8" d="M0 73h22a14 14 0 0 1 20-10 21 21 0 0 1 39 5 13 13 0 0 1 17 10H0zM206 99h10a13 13 0 0 1 23-5 9 9 0 0 1 13 8h-46zM665 103h67a15 15 0 0 1 21-9 24 24 0 0 1 44-6h3v19H665z"/>
+    <path fill="none" stroke="#59629e" stroke-width="1.7" stroke-linecap="round" d="M189 49q6-1 9 4 2-6 8-7m8-9q4 0 6 3 2-4 6-4m319 53q5-1 8 3 1-5 7-6"/>
+    <path fill="#152457" transform="translate(252 7) scale(3.7)" d="M20.7743 19.6026L22.681 21.5311C21.1556 23.0357 19.1854 23.735 17.0457 23.735C11.5374 23.735 9.20705 19.9417 9.18586 16.0848C9.16468 12.2067 11.6857 8.26501 17.0457 8.26501C19.0583 8.26501 20.965 9.02792 22.4903 10.5325L20.626 12.3338C19.6515 11.3802 18.338 10.9352 17.0457 10.9352C13.4653 10.9352 11.9188 13.6053 11.94 16.0848C11.9612 18.543 13.3806 21.1072 17.0457 21.1072C18.338 21.1072 19.7998 20.5774 20.7743 19.6026ZM31.2187 8.26501C36.3244 8.26501 38.8667 12.1855 38.8243 16.0636C38.7819 19.8993 36.4303 23.735 31.2187 23.735C26.0071 23.735 23.592 19.9841 23.592 16.0848C23.592 12.1855 26.0918 8.26501 31.2187 8.26501ZM31.2187 10.808C27.7231 10.808 26.2825 13.6265 26.3461 16.1272C26.4096 18.5642 27.7231 21.1708 31.2187 21.1708C34.7143 21.1708 36.0278 18.543 36.0702 16.106C36.1126 13.6053 34.7143 10.808 31.2187 10.808ZM50.6246 17.7589V8.54051H53.4211V23.3959H51.6839V23.4171L43.8876 13.3934V23.3959H41.0911V8.5617H43.358L50.6246 17.7589ZM67.7636 23.3959L66.5137 20.5986H58.7598L57.4887 23.3959H54.4592L61.1114 8.5617H64.1621L70.8143 23.3959H67.7636ZM65.3908 17.992L62.6367 11.6769L59.8826 17.992H65.3908Z"/>
+    <!-- Distant rooftops -->
+    <path fill="#adaed9" d="M0 130h30v-10h18v14h31v-9h27v9h73v-16h16v16h38v-11h27v21h18v-14h28v6h29v-14h14v11h37v-6h35v-8h8v8h16v14h29v-27h22v18h27v-8h19v10h24v-34h23v38h55v-10h28v-11h43v15h28v-20h25v18h42v59H0z"/>
+    <!-- Berliner Dom and Fernsehturm -->
+    <g fill="#6475b5">
+      <path d="M109 164v-49h14q-1-21 19-28v-7l4-9 4 9v7q20 7 19 28h14v49zM146 63l1 13h-2z"/>
+      <path d="M103 134v-21h-2q0-9 7-11l2-11 2 11q7 2 7 11h-2v21zm72 0v-21h-2q0-9 7-11l2-11 2 11q7 2 7 11h-2v21z"/>
+      <path d="M610 164l5-110h4l5 110z"/>
+      <circle cx="617" cy="66" r="13"/>
+      <path d="M616 15h2v26h2v16h-6V41h2z"/>
+    </g>
+    <path stroke="#ff715e" stroke-width="2" d="M617 16v5m0 5v5m0 5v5"/>
+    <path stroke="#ffe0be" stroke-width="2" stroke-dasharray="3 2" d="M604 67h26M126 112h41"/>
+    <path fill="#465698" d="M0 112h24v28h12v-8h18v14h10v-24h22v-6h5v6h8v12h29v-6l18-10 18 10v6h42v8h18v-9h21v15h40v-10h16v-16h4l4-11 4 11h4v17h13v6h34v-9h20v15h52v-13h26v8h23v-10h15v-9h8v9h16v13h19v-12h31v10h20v-16h19v15h29v-8h16v-15h26v13h28v-10h16v-9h6v9h14v15h26v-23h22v11h17v54H0z"/>
+    <g fill="#9daae1">
+      <use href="#windows" x="68" y="132"/>
+      <use href="#windows" x="68" y="142"/>
+      <use href="#windows" x="137" y="132"/>
+      <use href="#windows" x="178" y="142"/>
+      <use href="#windows" x="547" y="142"/>
+      <use href="#windows" x="653" y="130"/>
+      <use href="#windows" x="653" y="140"/>
+      <use href="#windows" x="706" y="134"/>
+      <use href="#windows" x="772" y="132"/>
+    </g>
+    <!-- U-Bahn viaduct and reflections in the Spree -->
+    <use href="#car" x="193" y="149"/>
+    <use href="#car" x="264" y="149"/>
+    <use href="#car" x="335" y="149"/>
+    <use href="#car" x="406" y="149"/>
+    <path fill="#849ce1" d="M0 182h800v30H0z"/>
+    <g fill="#28396b">
+    <use href="#arch" x="0" y="166"/>
+    <use href="#arch" x="80" y="166"/>
+    <use href="#arch" x="160" y="166"/>
+    <use href="#arch" x="240" y="166"/>
+    <use href="#arch" x="320" y="166"/>
+    <use href="#arch" x="400" y="166"/>
+    <use href="#arch" x="480" y="166"/>
+    <use href="#arch" x="560" y="166"/>
+    <use href="#arch" x="640" y="166"/>
+    <use href="#arch" x="720" y="166"/>
+      <path d="M0 164h800v5H0zM0 182h112v17H0zM681 182h119v17H681z"/>
+    </g>
+    <path stroke="#f3c7b1" stroke-width="2" stroke-linecap="round" d="M21 205h47m68-12h41m11 10h14m62-11h52m45 6h13m33 9h52m29-17h39m17 13h19m34-11h39m32 12h46m29-1h12"/>
+    <path stroke="#ffcf78" stroke-width="2" stroke-linecap="round" d="M276 197h25m13 7h30m18-11h44M686 202h12m-5 5h23"/>
+  </g>
+</svg>
